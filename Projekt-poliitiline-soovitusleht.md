@@ -13,6 +13,9 @@ Rakendus koosneks põhiliselt neljast lehest
 
 Kõikidel sisestustel tuleb isikud digitaalselt identifitseerida.
 
+## Prototüüp
+Prototüüp on repos failina VL_slaidid_RT_MS_LL.pptx. See kujutab endast slaidikava, kus lehe kujundust on näidatud piltidena.
+
 ## Tiimi liikmed
 
 Laura Lilleste, e-mail: lauralilleste@gmail.com
