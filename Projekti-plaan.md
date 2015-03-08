@@ -1,0 +1,5 @@
+Veebirakenduse loomisel kasutame MySQL; PHP;  HTML; JavaScript; CSS.
+Meeskonnas saab tööjaotus olema nii võrdne kui vähegi võimalik. Võib juhtuda, et keegi tegeleb rohkem välimuse ja keegi teine loogikaga, mis iseenesest on täiesti tavaline selliste projektide juures. Iga liige on mõnes aspektis teistest kogenum või osavam ja seega tegeleb selle aspektiga rohkem, samas mõne teise ülesande puhul vähem. Otsest projekti juhti pole, liige Laura Lilleste ehk on kõige rohkem juhi ülesannetega (tema kasutajas on näiteks kood üleval jne). Projektiga tegeleme enamasti oma kodudes, kasutades suhtluseks interneti abi, kokku saame ainult praktikumides, kui pole just erijuht ja kokkusaamine oleks väga vajalik. 
+
+tabel ajakasutusest google docs lehel
+https://docs.google.com/document/d/13_mEY_2NVUvZsxdsNwRmKBMSbSpB5bZ0tVBcmu6YjPQ
