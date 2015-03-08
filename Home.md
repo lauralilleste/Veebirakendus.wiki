@@ -1,1 +1,2 @@
-Welcome to the Veebirakendus wiki!
+Link testkeskkonnale:
+http://soovita.azurewebsites.net/index.html
