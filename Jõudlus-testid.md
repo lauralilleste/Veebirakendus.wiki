@@ -1,7 +1,7 @@
 Jõudlus testide tegemisel on kasutatud keskkonda http://loadimpact.com/.
 ![Testi andmed](http://i.imgur.com/SAyk0B7.png)
 
-Testimisel on simuleeritud 25 kasutaja tegevust. Iga neist tegutseb lehel korraga 5 sekundit.
+Testimisel on simuleeritud 25 kasutaja tegevust. Test kestab kokku 5 minutit ja kokku tehti 438 päringut.
 
 ![Kasutajate aktiivsus ja ajad](http://i.imgur.com/T5d8YLJ.png)
 
